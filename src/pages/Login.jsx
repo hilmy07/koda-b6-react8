@@ -1,14 +1,14 @@
 import React, { useContext, useState } from "react";
 import { AuthContext } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
-import useLocalStorage from "../hooks/useLocalStorage";
+// import useLocalStorage from "../hooks/useLocalStorage";
 
 function Login() {
   const auth = useContext(AuthContext);
   const navigate = useNavigate();
-  const [email, setEmail] = useLocalStorage("email", "");
+  // const [email, setEmail] = useLocalStorage("email", "");
 
-  //   const [email, setEmail] = useState("");
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
   const handleLogin = (e) => {
